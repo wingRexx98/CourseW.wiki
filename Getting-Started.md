@@ -1,0 +1,1 @@
+1. Download and setup [VSCode](https://code.visualstudio.com/download)
