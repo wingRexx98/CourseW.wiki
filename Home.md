@@ -7,3 +7,5 @@ Backlog (what to do): https://docs.google.com/spreadsheets/d/1CyCMVuPZ2W9SnEkLS4
 Group report: https://docs.google.com/document/d/1wuweOCBqbwmHVEYnO_RASYUoeGBCpbC0MvrLOALWtSM/edit?ts=5cbd6e81
 
 Group presentation: https://docs.google.com/presentation/d/1EOHcfGEpl7JhhTCXWukvnr4L4NOzx19hi-5csy7X90k/edit?ts=5cbec6b6
+
+Test cases and Log: https://drive.google.com/open?id=1zumZgFp7oM4NvxItZoQL6Err5cuKlfFT
